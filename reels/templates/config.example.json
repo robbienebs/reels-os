@@ -1,0 +1,314 @@
+{
+  "_about": "Your reels-os settings. The setup steps fill these in with you; setup/ and workflows/ explain every key.",
+  "tier": "engine",
+  "timezone": "America/New_York",
+  "post_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+  ],
+  "creator": {
+    "name": "",
+    "handle": "",
+    "niche": ""
+  },
+  "audience": {
+    "callout_required": true,
+    "say_words": [],
+    "text_words": []
+  },
+  "cta": {
+    "say": "",
+    "text_box": "",
+    "text_words": [
+      6,
+      7
+    ],
+    "match_words": [
+      "bio",
+      "link",
+      "linked",
+      "profile"
+    ]
+  },
+  "scripts": {
+    "main_seconds": [
+      60,
+      75
+    ],
+    "experiment_seconds": [
+      60,
+      90
+    ],
+    "max_take_words": 22,
+    "script_words_per_min": 130,
+    "need_ok": "all",
+    "teleprompter": "none",
+    "teleprompter_order": "compact",
+    "banned_phrases": []
+  },
+  "hooks": {
+    "per_script": 4,
+    "levers": [
+      "story",
+      "contrarian",
+      "question",
+      "promise",
+      "confession",
+      "insider"
+    ],
+    "text_words": [
+      2,
+      6
+    ],
+    "say_max": 20,
+    "text_filler_start": [
+      "why",
+      "how",
+      "what",
+      "the"
+    ],
+    "banned": [
+      "listen",
+      "watch this",
+      "this is for you",
+      "you need to hear this"
+    ]
+  },
+  "filming": {
+    "spots": [
+      {
+        "id": "facetime",
+        "label": "FaceTime-style, phone in your hand"
+      },
+      {
+        "id": "camera",
+        "label": "talk to camera, phone on a stand"
+      }
+    ],
+    "spot_detect": "face_size",
+    "restart_wake": "claude",
+    "restart_phrases": [
+      "starting over",
+      "start over"
+    ]
+  },
+  "intake": {
+    "folder": "~/Downloads",
+    "quiet_min": 10,
+    "until": "21:00",
+    "settle_s": 10
+  },
+  "transcribe": {
+    "provider": "elevenlabs",
+    "model": "scribe_v2",
+    "language": "en"
+  },
+  "audio": {
+    "target_lufs": -14,
+    "lag_s": {
+      "DJI": 0.1
+    },
+    "sync_limit_ms": 20
+  },
+  "video": {
+    "ffmpeg": "ffmpeg",
+    "ffprobe": "ffprobe",
+    "encoder": "auto",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "look": {
+    "headline": {
+      "font": "assets/fonts/Inter.ttf",
+      "size": 86,
+      "weight": 700,
+      "color": "#FFFFFF",
+      "box": "#FF3351",
+      "pad_x": 28,
+      "pitch": 110,
+      "radius": 18,
+      "top": 340,
+      "min_top": 270,
+      "max_w": 900,
+      "min_size": 48,
+      "max_lines": 3,
+      "face_gap": 10,
+      "min_s": 3.0,
+      "max_s": 4.0
+    },
+    "cta": {
+      "_note": "Empty keys use the headline values; the box sits where the headline ended."
+    },
+    "captions": {
+      "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+      "size": 80,
+      "color": "#FFFFFF",
+      "outline": 5,
+      "outline_color": "#000000",
+      "cx": 510,
+      "cy": 1310,
+      "max_words": 3,
+      "max_w": 780,
+      "lead_s": 0.04,
+      "break_gap_s": 0.4,
+      "hold_gap_s": 0.45,
+      "hold_s": 0.25,
+      "pop": true
+    },
+    "cover_ms": 1500,
+    "face_check": true,
+    "word_fixes": {}
+  },
+  "blocks": [
+    {
+      "n": 1,
+      "times": [
+        "06:00",
+        "07:00",
+        "08:00",
+        "09:00"
+      ],
+      "script": "1",
+      "spot": "facetime"
+    },
+    {
+      "n": 2,
+      "times": [
+        "09:45",
+        "10:30",
+        "11:15",
+        "12:00"
+      ],
+      "script": "2",
+      "spot": "facetime"
+    },
+    {
+      "n": 3,
+      "times": [
+        "12:45",
+        "13:30",
+        "14:15",
+        "15:00"
+      ],
+      "script": "experiment",
+      "spot": "facetime"
+    },
+    {
+      "n": 4,
+      "times": [
+        "15:45",
+        "16:30",
+        "17:15",
+        "18:00"
+      ],
+      "script": "1",
+      "spot": "camera"
+    },
+    {
+      "n": 5,
+      "times": [
+        "18:45",
+        "19:30",
+        "20:15",
+        "21:00"
+      ],
+      "script": "2",
+      "spot": "camera"
+    }
+  ],
+  "ramp": {
+    "start_date": "",
+    "start_step": 1,
+    "step_days": 7,
+    "max_step": 5,
+    "steps": [
+      [
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "ask_status": true,
+    "status_fresh_days": 3
+  },
+  "instagram": {
+    "trials": "auto",
+    "graduation": "MANUAL",
+    "share_to_feed": false,
+    "caption": "",
+    "lead_min": 120,
+    "window_min": 15,
+    "retry_trials_on": "mon"
+  },
+  "media_link": {
+    "order": [
+      "gcs",
+      "daily",
+      "once"
+    ],
+    "gcs_bucket": "",
+    "gcs_key_file": "config/gcs/service-account.json",
+    "signed_minutes": 60,
+    "daily_enabled": false,
+    "cloudflared": "cloudflared"
+  },
+  "repost": {
+    "enabled": true,
+    "at": "15:20",
+    "every_days": 60,
+    "min_width": 720
+  },
+  "review": {
+    "port": 3130
+  },
+  "library": {
+    "rescript_days": [
+      14,
+      21
+    ],
+    "winner_top_pct": 10,
+    "min_views": 0,
+    "min_age_days": 14
+  },
+  "winners": {
+    "at_age_h": 48,
+    "rank": [
+      "views",
+      "avg_watch_time",
+      "shares"
+    ]
+  },
+  "notify": {
+    "method": "macos",
+    "morning_at": "07:00",
+    "evening_at": "19:00"
+  },
+  "retention_h": 48,
+  "launchd_prefix": "com.reels-os"
+}

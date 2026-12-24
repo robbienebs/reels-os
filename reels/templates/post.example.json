@@ -1,0 +1,30 @@
+{
+  "reel": 1,
+  "script": "1",
+  "kind": "main",
+  "experiment": false,
+  "status": "in teleprompter",
+  "title": "Why my clients stopped counting steps",
+  "topic": "step counts",
+  "pain_point": "doing everything right and still stuck",
+  "why": "proven topic, due for a re-script; their original hook kept as hook 1",
+  "hooks": [
+    {"say": "I stopped telling my clients to hit ten thousand steps, and here is what happened.", "text_box": "I quit the step goal", "lever": "confession", "modeled_on": "winner ABC123", "original": true},
+    {"say": "Most busy parents I coach are walking more than ever and losing nothing.", "text_box": "Busy parents, more steps, no change", "lever": "contrarian", "modeled_on": "hook bank: the flip", "original": false},
+    {"say": "Can you guess what a client changed the week the scale finally moved?", "text_box": "The week it finally moved", "lever": "question", "modeled_on": "hook bank: the guess", "original": false},
+    {"say": "There is one number I check before I ever look at a busy parent's steps.", "text_box": "The number before steps", "lever": "insider", "modeled_on": "hook bank: the one thing", "original": false}
+  ],
+  "hooks_needed": 4,
+  "body": ["Every line here comes from something they said, in their words.", "Each line is 22 words or fewer, and the whole body is read in one take."],
+  "cta": "If you want the plan I give my clients, it's free at the link in my bio.",
+  "cta_text_box": "Free plan at the link in bio",
+  "sources": ["winner ABC123 transcript", "brain dump 2027-01-03 voice memo"],
+  "winner": {"key": "ABC123", "link": "https://www.instagram.com/reel/ABC123/", "views": 41200, "how": "rescript"},
+  "checks": {"passed": true, "problems": [], "notes": [], "script_hash": "<16 hex characters: the script's words>"},
+  "hook_audit": {"by": "fresh reviewer, workflows/hook-audit.md", "passed": true, "script_hash": "<the same>", "summary": "all four hold back the payoff",
+                 "hooks": [{"n": 1, "verdict": "pass", "problems": []}, {"n": 2, "verdict": "pass", "problems": []},
+                           {"n": 3, "verdict": "pass", "problems": []}, {"n": 4, "verdict": "pass", "problems": []}]},
+  "creator_ok": {"words": "These are good, load them", "script_hash": "<the same>", "audit_passed": true},
+  "teleprompter": {"verified": true, "url": "", "script_hash": "<the same>"},
+  "versions_v2": []
+}

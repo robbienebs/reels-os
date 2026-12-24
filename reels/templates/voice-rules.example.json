@@ -1,0 +1,28 @@
+{
+ "_about": "Rules for tools/voice/voice_check.py. Setup 02 copies this file to references/voice-rules.json in your OS and makes it yours; your file is laid over this one key by key (channels merge one channel at a time), so a key you leave out keeps the value here and an empty list turns it off. Patterns are Python regular expressions, matched without case after curly quotes are made straight. Any rule can carry 'channels' (check it only there) and 'fix' (what to do instead). Your own rules also carry 'said' (your words when you made the rule) and 'date' (YYYY-MM-DD). If a warning flags words you really say, take them out of its pattern.",
+ "version": 1,
+ "errors": [
+  {"name": "em or en dash", "pattern": "[\\u2013\\u2014]", "fix": "use a period, a comma or a new sentence"}
+ ],
+ "warnings": [
+  {"name": "spaced hyphen (reads like a dash)", "pattern": "(?<=\\S)[ \\t]+-{1,2}[ \\t]+(?=\\S)|(?<=\\w)--(?=\\w)", "fix": "make it two sentences"},
+  {"name": "AI tell", "pattern": "\\b(?:let'?s dive (?:in|into|deep)|dive deep into|delv(?:e|es|ing) into|in today'?s (?:fast[- ]paced|digital|modern|busy|ever[- ]changing) world|in the ever[- ](?:evolving|changing)|it'?s not just about|it'?s important to (?:note|remember)|it'?s worth noting|here'?s the kicker|buckle up|without further ado|look no further|rest assured|a testament to|tapestry|navigat(?:e|ing) the (?:complexities|world|landscape)|in the realm of|the landscape of|embark on|unleash (?:your|the)|harness the power|game[- ]changer|unlock (?:your|the|their) (?:full )?potential|take (?:it|your \\w+) to the next level|let that sink in|read that again|say goodbye to|imagine a world|stay tuned|in conclusion|at its core|the best part\\?|the result\\?|spoiler alert|plot twist|whether you'?re a)(?!\\w)", "fix": "say it the way you would out loud"},
+  {"name": "hype or guru word", "pattern": "\\b(?:elevat(?:e|es|ed|ing)|empower(?:s|ed|ing|ment)?|transformative|transformational|synergy|leverag(?:e|es|ed|ing)|holistic|paradigm|mindset shift|level up|next level|crush(?:ing)? it|beast mode|manifest(?:ing|ation)?|abundance|best self|limitless|unstoppable|supercharg(?:e|ed|ing)|skyrocket(?:s|ed|ing)?|revolutioni[sz](?:e|es|ed|ing)|life[- ]changing|secret sauce)\\b", "fix": "use the plain word you would say"},
+  {"name": "written, not spoken", "pattern": "\\b(?:utili[sz](?:e|es|ed|ing)|facilitat(?:e|es|ed|ing)|optimi[sz](?:e|es|ed|ing)|streamlin(?:e|es|ed|ing)|robust|seamless(?:ly)?|cutting[- ]edge|innovative|pivotal|crucial|vital|foster(?:s|ed|ing)?|bolster(?:s|ed|ing)?|underscor(?:e|es|ed|ing)|showcas(?:e|es|ed|ing)|meticulous(?:ly)?|intricate|comprehensive|furthermore|moreover|additionally|nevertheless|consequently|thus|hence|whilst|endeavou?rs?)\\b", "fix": "use the word you would say out loud"}
+ ],
+ "banned_phrases": [],
+ "_banned_phrase_shape": {"phrase": "a phrase you never say", "level": "error", "instead": "what you would say", "said": "your words when you banned it", "date": "YYYY-MM-DD", "channels": ["reel", "caption"]},
+ "signature": {"phrases": [], "warn_above": 3},
+ "profanity": "\\b(?:fuck\\w*|motherfuck\\w*|shit\\w*|bullshit|bitch\\w*|asshole\\w*|damn\\w*|goddamn\\w*|crap|piss(?:ed)?|bastards?)\\b",
+ "channels": {
+  "reel": {"max_words": 240, "over_limit": "warn", "sentence_median_max": 15, "profanity": "warn"},
+  "caption": {"max_chars": 2200, "over_limit": "error", "sentence_median_max": 15, "profanity": "warn"},
+  "dm": {"max_chars": 1000, "over_limit": "warn", "sentence_median_max": 15, "profanity": "error"},
+  "sms": {"max_chars": 320, "over_limit": "warn", "sentence_median_max": 15, "profanity": "error"},
+  "email": {"max_words": 350, "over_limit": "warn", "sentence_median_max": 20, "profanity": "error"},
+  "long": {"sentence_median_max": 20, "profanity": "warn"}
+ },
+ "_channels_about": "max_words, max_chars and min_words per channel; over_limit is warn or error; sentence_median_max is used until analyze.py has your own numbers; profanity is allow, warn or error.",
+ "targets": {"sentence_median": null, "sentence_p75": null, "question_share": null, "you_per_1k": null, "i_per_1k": null},
+ "_targets_about": "Leave these null to compare drafts with voice-data/analysis/stats.json; a number here wins over it."
+}

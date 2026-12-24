@@ -1,0 +1,17 @@
+# Kept out of your OS backups: video, caches, raw transcripts and keys.
+.cache/
+.venv/
+voice-data/
+.env
+posts/**/reels-raw/
+posts/**/versions/
+posts/**/versions_v2/
+posts/**/burned/
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.m4a
+*.aiff
+*.mp3
+__pycache__/

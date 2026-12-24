@@ -1,0 +1,210 @@
+{
+  "reel": 2,
+  "script": "experiment",
+  "kind": "experiment",
+  "experiment": true,
+  "status": "awaiting ok",
+  "length_s": [
+    60,
+    90
+  ],
+  "created": "2027-01-02T19:20:00-06:00",
+  "title": "My zero energy dinner",
+  "topic": "zero energy dinners",
+  "pain_point": "too tired to think about food at 6 PM",
+  "why": "New topic from Jordan's pick of three; three questions, then a voice memo brain dump, cut in Jordan's sentences.",
+  "hooks": [
+    {
+      "say": "Every parent has a zero energy dinner, and mine is honestly embarrassing.",
+      "text_box": "Parents, my laziest dinner",
+      "lever": "confession",
+      "modeled_on": "hook bank: the admission",
+      "original": false
+    },
+    {
+      "say": "Nobody tells busy parents that a sad dinner still counts as a win.",
+      "text_box": "Parents, the sad dinner rule",
+      "lever": "contrarian",
+      "modeled_on": "hook bank: nobody tells you",
+      "original": false
+    },
+    {
+      "say": "Want to know what I make when the kids beat me home and I've got nothing?",
+      "text_box": "Kids beat parents home",
+      "lever": "question",
+      "modeled_on": "hook bank: want to know",
+      "original": false
+    },
+    {
+      "say": "Here's what I keep in the freezer for the nights a parent just can't.",
+      "text_box": "Freezer backup for parents",
+      "lever": "insider",
+      "modeled_on": "hook bank: what I keep",
+      "original": false
+    }
+  ],
+  "hooks_needed": 4,
+  "body": [
+    "Okay, so it's eggs. Scrambled eggs, a tortilla, whatever cheese is left, and frozen peas I barely heat up.",
+    "That's it. That's the meal.",
+    "And for a long time I felt guilty about it, like I was failing at the exact thing I teach.",
+    "But here's what changed my mind.",
+    "On those nights the choice was never eggs or a roast chicken.",
+    "The choice was eggs or the drive-through, and the eggs win every single time.",
+    "So now there's a zero energy list on our fridge.",
+    "Three dinners that take five minutes and zero thinking.",
+    "Eggs and tortillas. Frozen dumplings with a bag of salad. Peanut butter toast and a banana, no shame.",
+    "When your brain is done for the day, you don't decide anything. You just pick one off the list.",
+    "Make yours tonight, before you need it."
+  ],
+  "cta": null,
+  "cta_text_box": null,
+  "sources": [
+    "Jordan's brain dump, 2027-01-02 voice memo (made up for this demo)"
+  ],
+  "winner": null,
+  "brain_dump": "voice memo 2027-01-02 (made up)",
+  "teleprompter": {},
+  "versions_v2": [],
+  "est_seconds": 70,
+  "checks": {
+    "at": "2027-01-02T19:41:00-06:00",
+    "passed": true,
+    "problems": [],
+    "notes": [],
+    "voice_check": [
+      "version 1: RULES   kit template (yours goes in <project>/references/voice-rules.json)",
+      "STATS   words 152 | sentences 17 | median 8 words | longest 20 (line 7) | questions 0 (0%) | 'you' 20/1k | 'i' 26/1k | exclamations 0 | about 70 s read aloud",
+      "VOICE   signature phrases: none",
+      "RESULT  0 errors, 0 warnings: passes",
+      "version 2: RULES   kit template (yours goes in <project>/references/voice-rules.json)",
+      "STATS   words 153 | sentences 17 | median 8 words | longest 20 (line 7) | questions 0 (0%) | 'you' 20/1k | 'i' 26/1k | exclamations 0 | about 71 s read aloud",
+      "VOICE   signature phrases: none",
+      "RESULT  0 errors, 0 warnings: passes",
+      "version 3: RULES   kit template (yours goes in <project>/references/voice-rules.json)",
+      "STATS   words 156 | sentences 17 | median 8 words | longest 20 (line 7) | questions 1 (6%) | 'you' 19/1k | 'i' 32/1k | exclamations 0 | about 72 s read aloud",
+      "VOICE   signature phrases: none",
+      "RESULT  0 errors, 0 warnings: passes",
+      "version 4: RULES   kit template (yours goes in <project>/references/voice-rules.json)",
+      "STATS   words 154 | sentences 17 | median 8 words | longest 20 (line 7) | questions 0 (0%) | 'you' 19/1k | 'i' 32/1k | exclamations 0 | about 71 s read aloud",
+      "VOICE   signature phrases: none",
+      "RESULT  0 errors, 0 warnings: passes"
+    ],
+    "script_hash": "7d788495dc28e93c"
+  },
+  "hook_audit": {
+    "at": "2027-01-02T19:45:00-06:00",
+    "by": "fresh reviewer (round 2, a new one)",
+    "script_hash": "7d788495dc28e93c",
+    "passed": true,
+    "hooks": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "problems": [],
+        "say_suggest": "",
+        "text_suggest": ""
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "problems": [],
+        "say_suggest": "",
+        "text_suggest": ""
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "problems": [],
+        "say_suggest": "",
+        "text_suggest": ""
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "problems": [],
+        "say_suggest": "",
+        "text_suggest": ""
+      }
+    ],
+    "summary": "The new text line on hook 2 holds the rule back; all four pass."
+  },
+  "hook_audit_rounds": [
+    {
+      "at": "2027-01-02T19:34:00-06:00",
+      "by": "fresh reviewer",
+      "script_hash": "ccf7899f736967a4",
+      "passed": false,
+      "hooks": [
+        {
+          "n": 1,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        },
+        {
+          "n": 2,
+          "verdict": "fail",
+          "problems": [
+            "the text line states the point the body makes, so there is nothing left to find out"
+          ],
+          "say_suggest": "",
+          "text_suggest": "Parents, the sad dinner rule"
+        },
+        {
+          "n": 3,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        },
+        {
+          "n": 4,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        }
+      ],
+      "summary": "Hook 2's text line gives the point away; the rest hold."
+    },
+    {
+      "at": "2027-01-02T19:45:00-06:00",
+      "by": "fresh reviewer (round 2, a new one)",
+      "script_hash": "7d788495dc28e93c",
+      "passed": true,
+      "hooks": [
+        {
+          "n": 1,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        },
+        {
+          "n": 2,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        },
+        {
+          "n": 3,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        },
+        {
+          "n": 4,
+          "verdict": "pass",
+          "problems": [],
+          "say_suggest": "",
+          "text_suggest": ""
+        }
+      ],
+      "summary": "The new text line on hook 2 holds the rule back; all four pass."
+    }
+  ]
+}
